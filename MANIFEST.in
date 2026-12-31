@@ -1,0 +1,4 @@
+include LICENSE
+include weights.zip
+recursive-include examples *.json *.py
+recursive-include tests *.py
